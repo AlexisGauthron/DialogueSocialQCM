@@ -1,0 +1,43 @@
+# Product Brief - [PROJECT_NAME]
+
+## Vision
+<!-- REPLACE: One-sentence vision for the product -->
+
+## Problem Statement
+<!-- REPLACE: What problem does this solve? Who has this problem? -->
+
+## Target Users
+<!-- REPLACE: Who are the primary users? -->
+
+| User Type | Description | Key Needs |
+|-----------|-------------|-----------|
+| <!-- REPLACE --> | <!-- REPLACE --> | <!-- REPLACE --> |
+
+## Goals
+<!-- REPLACE: 3-5 measurable goals -->
+
+1. <!-- REPLACE -->
+2. <!-- REPLACE -->
+3. <!-- REPLACE -->
+
+## Non-Goals (Out of Scope)
+<!-- REPLACE: What this project intentionally does NOT do -->
+
+- <!-- REPLACE -->
+
+## Success Metrics
+<!-- REPLACE: How will you measure success? -->
+
+| Metric | Target | How Measured |
+|--------|--------|-------------|
+| <!-- REPLACE --> | <!-- REPLACE --> | <!-- REPLACE --> |
+
+## Constraints
+<!-- REPLACE: Technical, business, or timeline constraints -->
+
+- <!-- REPLACE -->
+
+## Open Questions
+<!-- REPLACE: Unresolved decisions or unknowns -->
+
+- <!-- REPLACE -->

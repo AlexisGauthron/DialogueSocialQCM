@@ -1,0 +1,39 @@
+# Project Context - [PROJECT_NAME]
+
+> This file defines the identity of the project. Update it once during setup, then rarely change it.
+> It is the "constitution" — the stable foundation that all agents reference.
+
+## Project Identity
+
+<!-- REPLACE: One paragraph describing what this project is -->
+
+## Tech Stack
+
+<!-- REPLACE: List the chosen technologies -->
+
+| Layer | Technology | Why |
+|-------|-----------|-----|
+| Frontend | <!-- REPLACE --> | <!-- REPLACE --> |
+| Backend | <!-- REPLACE --> | <!-- REPLACE --> |
+| AI/ML | <!-- REPLACE --> | <!-- REPLACE --> |
+| Database | <!-- REPLACE --> | <!-- REPLACE --> |
+| Hosting | <!-- REPLACE --> | <!-- REPLACE --> |
+
+## Core Constraints
+
+<!-- REPLACE: Non-negotiable rules for this specific project -->
+
+- <!-- REPLACE: e.g., "Must support offline mode" -->
+- <!-- REPLACE: e.g., "Response time < 200ms on all API endpoints" -->
+- <!-- REPLACE: e.g., "No paid API calls in development/testing" -->
+
+## Target Users
+
+<!-- REPLACE: Who uses this and what do they need -->
+
+## What This Project Is NOT
+
+<!-- REPLACE: Explicit boundaries to prevent scope creep -->
+
+- <!-- REPLACE: e.g., "Not a mobile app (web only)" -->
+- <!-- REPLACE: e.g., "Not a multi-tenant SaaS" -->
